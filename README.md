@@ -1,120 +1,180 @@
-# Workshop_1_Tools_and_Libraries
+# Machine Learning, Deep Learning & Security Labs
 
-Welcome to the introductory workshop for Machine Learning, Deep Learning & Security (MLDLS).
+A collection of practical workshops completed as part of the **Machine Learning, Deep Learning & Security (MLDLS)** course.
 
-This workshop serves as a pilot session designed to achieve two main goals:
+This repository contains four progressive workshops covering Python scientific libraries, machine learning workflows, phishing detection, and deep learning applications in cybersecurity.
 
-1. Technical Validation: Verify that your Python environment, dependencies, and core libraries (NumPy, Pandas, Matplotlib, Seaborn) are correctly configured.
+## Workshops
 
-2. Workflow & Grading Assessment: Familiarize you with the automated grading system (nbgrader) and the Git submission workflow (upstream / origin) that will be used for all remaining practical sessions throughout the semester.
+### Workshop 1 — Tools and Libraries
 
-To test your environment, this session applies the Spam Classification example covered during the introductory lecture, framed within an IT security context.
+**Focus:** Python environment, scientific computing libraries, and fundamental machine learning operations.
 
-## Objectives
+Topics include:
+- Python environment and library validation.
+- NumPy and matrix operations.
+- Pandas for data manipulation.
+- Matplotlib and Seaborn for visualization.
+- Sigmoid function and binary classification.
+- Git workflow and notebook-based exercises.
 
-By completing this workshop, you will:
+**Main notebook:** `Workshop_1_Tools_and_Libraries/Workshop_1_Tools_and_Libraries.ipynb`
 
-* Verify your local Python runtime environment and library versions.
+### Workshop 2 — Scikit-learn Workflow
 
-* Master the Git submission pipeline (pulling updates from upstream and pushing solutions to your private origin).
+**Focus:** Applying a machine learning workflow using Scikit-learn.
 
-* Respond using nbgrader autograded cells.
+Topics include:
+- Data preprocessing and preparation.
+- Training machine learning models.
+- Model evaluation.
+- Classification workflow.
+- Saving and loading trained models.
 
-* Implement matrix operations ($z = S\theta + b$), sigmoid vector operations, and binary thresholding for spam detection using NumPy.
+**Main notebook:** `Workshop_2_Scikit_learn_Workflow/TP2_Scikit_learn_Workflow.ipynb`
 
-## Repository Contents
+### Workshop 3 — Phishing Detection
 
-Your template repository contains the following files:
+**Focus:** Detecting phishing URLs using machine learning techniques.
 
+Topics include:
+- URL analysis and feature extraction.
+- Phishing and legitimate URL classification.
+- Dataset preprocessing.
+- Feature engineering.
+- Machine learning model training and evaluation.
+
+**Dataset:** `PhiUSIIL_Phishing_URL_Dataset.csv`
+
+**Main notebook:** `Workshop_3_Phishing_Detection/TP3_Phishing_Detection.ipynb`
+
+### Workshop 4 — Deep Learning in Security
+
+**Focus:** Exploring deep learning techniques for cybersecurity applications.
+
+Topics include:
+- Deep learning fundamentals.
+- Neural network architectures.
+- CNN and LSTM models for phishing URL detection.
+- Character-level URL representation.
+- NSL-KDD network intrusion detection.
+- Model evaluation and classification performance.
+
+**Datasets:**
+- PhiUSIIL Phishing URL Dataset.
+- NSL-KDD (`KDDTrain+` and `KDDTest+`).
+
+**Main notebook:** `Workshop_4_Deep_Learning_in_Security/TP4_DL_in_Security.ipynb`
+
+---
+
+## Repository Structure
+
+```text
+MLDLS_Labs/
+│
+├── README.md
+│
+├── Workshop_1_Tools_and_Libraries/
+│   ├── Workshop_1_Tools_and_Libraries.ipynb
+│   ├── Workshop_1_Tools_and_Libraries.pdf
+│   ├── TP1.ipynb
+│   └── logins_clean.csv
+│
+├── Workshop_2_Scikit_learn_Workflow/
+│   ├── TP2_Scikit_learn_Workflow.ipynb
+│   ├── Workshop_2_Scikit_learn_Workflow.pdf
+│   ├── logins.csv
+│   └── tumor_model.joblib
+│
+├── Workshop_3_Phishing_Detection/
+│   ├── TP3_Phishing_Detection.ipynb
+│   ├── Workshop_3_Phishing_Detection.pdf
+│   └── PhiUSIIL_Phishing_URL_Dataset.csv
+│
+└── Workshop_4_Deep_Learning_in_Security/
+    ├── TP4_DL_in_Security.ipynb
+    ├── KDDTrain+.txt
+    ├── KDDTest+.txt
+    └── PhiUSIIL_Phishing_URL_Dataset.csv
 ```
-Workshop_1_Tools_and_Libraries/
-├── README.md                              <-- This instruction file
-├── Workshop_1_Tools_and_Libraries.pdf     <-- The official workshop subject & statements
-├── Workshop_1_Tools_and_Libraries.ipynb   <-- The notebook to complete and submit
-└── logins.csv                             <-- Authentication log dataset for future exercises
 
+## Requirements
+
+The workshops use Python and Jupyter Notebook environments.
+
+Depending on the workshop, the following libraries may be required:
+
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- TensorFlow / Keras
+- Joblib
+
+Install the main dependencies using:
+
+```bash
+pip install numpy pandas matplotlib seaborn scikit-learn joblib tensorflow jupyter
 ```
 
-## Environment & Setup Instructions
+**Note:** TensorFlow is mainly required for Workshop 4. Some workshops may require additional dependencies depending on the exercises.
 
-You can complete this assignment locally using VS Code / JupyterLab, or online using Google Colab.
+## Getting Started
 
-### 1. Local Setup (VS Code / JupyterLab)
+1. Clone the repository:
 
-1. Link Central Template Repository (Upstream):
-   Open your terminal in your local repository folder and run:
-
-   ```
-   git remote add upstream https://github.com/ING4-MLDLS/Workshop_1_Tools_and_Libraries.git
-   
-   ```
-
-2. Fetch Assignment Files:
-   Retrieve the workshop files into your working branch:
-
-   ```
-   git fetch upstream
-   git merge upstream/main --allow-unrelated-histories -m "Fetch Workshop 1 template"
-   
-   ```
-
-3. Open Notebook:
-   Launch JupyterLab or VS Code and open `Workshop_1_Tools_and_Libraries.ipynb`.
-
-### 2. Google Colab Setup
-
-1. Open in Google Colab:
-
-   * Go to Google Colab.
-
-   * Click on the GitHub tab.
-
-   * Enter the repository URL: `https://github.com/ING4-MLDLS/Workshop_1_Tools_and_Libraries.git`.
-
-   * Select `Workshop_1_Tools_and_Libraries.ipynb`.
-
-2. Save Work directly to GitHub:
-
-   * As you complete your code, go to File -> Save a copy in GitHub.
-
-   * Select your private repository (origin).
-
-   * Ensure the file path remains exactly: `Workshop_1_Tools_and_Libraries.ipynb`.
-
-   * Add a commit message (e.g., "Update Workshop 1 answers") and click OK.
-
-## Rules for Answer Insertion & Autograding
-
-Your answers will be collected and evaluated automatically using nbgrader. Please follow these mandatory rules:
-
-1. Keep Filenames Intact: Do NOT rename `Workshop_1_Tools_and_Libraries.ipynb`.
-
-2. Insert Answers in Dedicated Cells: Write your code strictly inside the designated solution blocks:
-
-   ```
-   # Your code here
-   
-   ```
-
-3. Do NOT Delete Test Cells: Read-only test cells (containing assert or hidden tests) are used by the automated evaluator. Do not modify or delete them.
-
-4. Kernel Restart Check: Before submitting, select Kernel -> Restart & Run All to verify that your notebook executes sequentially without errors.
-
-## Submission Process
-
-Once all exercises are completed and verified:
-
-1. Save your notebook file (`Workshop_1_Tools_and_Libraries.ipynb`).
-
-2. Open your terminal in your local repository directory.
-
-3. Commit and push your work to your private student repository (origin):
-
+```bash
+git clone https://github.com/abderrahmaneimlouli/MLDLS_Labs.git
 ```
-git add Workshop_1_Tools_and_Libraries.ipynb
-git commit -m "Submit Workshop 1: Tools and Libraries"
+
+2. Navigate to the repository:
+
+```bash
+cd MLDLS_Labs
+```
+
+3. Install the required dependencies.
+
+4. Open the notebook corresponding to the workshop:
+
+```bash
+jupyter notebook
+```
+
+5. Navigate to the desired workshop folder and open its main notebook.
+
+## Working with the Notebooks
+
+- Read the corresponding workshop PDF before starting the exercises.
+- Execute notebook cells sequentially.
+- Complete the designated solution cells.
+- Avoid modifying provided test or evaluation cells.
+- Restart the kernel and run all cells before submitting or saving your final work.
+
+## Git Submission Workflow
+
+To submit your changes to your personal repository:
+
+```bash
+git add .
+git commit -m "Complete workshop exercises"
 git push origin main
-
 ```
 
-Important: Ensure your final code is pushed to your main branch before the submission deadline. Automatic collection scripts will pull directly from your private GitHub repository.
+Make sure that your completed notebooks and required files are committed and pushed to the appropriate branch.
+
+---
+
+## Author
+
+**Abderrahmane Imlouli**
+
+Cybersecurity Engineering Student
+
+GitHub: [@abderrahmaneimlouli](https://github.com/abderrahmaneimlouli)
+
+---
+
+*Machine Learning, Deep Learning & Security (MLDLS) — Practical Workshops.*
